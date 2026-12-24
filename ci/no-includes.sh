@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/sw/bash/bin/bash
 
 # Don't allow any system include directives in tests.
 # 
